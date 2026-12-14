@@ -10,6 +10,7 @@ Software architect in New York. I design and build AI systems, trading infrastru
 ## Featured projects
 | Project | What it is | Stack |
 |---|---|---|
+| [hermes-govcon-platform](https://github.com/tburgernyc/hermes-govcon-platform) | AI-assisted federal contracting platform: solicitation triage, proposals, compliance-as-code, vendor portal | Next.js, Postgres RLS, Claude |
 | [TLPTOOL](https://github.com/tburgernyc/TLPTOOL) | Studio app for solo video production: speech card capture, AI scripts, teleprompter | React, TypeScript, Gemini |
 | [quivr-dating-app](https://github.com/tburgernyc/quivr-dating-app) | Location-based dating app with live map, realtime chat and subscriptions | Next.js, Supabase, Mapbox, Stripe |
 | [Top10Prom-Ecosystem](https://github.com/tburgernyc/Top10Prom-Ecosystem) | Multi-tenant SaaS for a 55-location boutique network | TypeScript, Turborepo |
